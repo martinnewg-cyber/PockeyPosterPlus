@@ -1,0 +1,7 @@
+{
+  "format": "passthm",
+  "version": 1,
+  "name": "example code",
+  "passcode": { "length": 6, "alphanumeric": false },
+  "keypad": { "style": "dark", "tint": "#FF3B30" }
+}
