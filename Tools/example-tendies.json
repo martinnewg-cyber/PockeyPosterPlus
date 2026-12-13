@@ -1,0 +1,10 @@
+{
+  "format": "tendies",
+  "version": 1,
+  "name": "Example pack",
+  "author": "you",
+  "items": [
+    { "id": "01", "slot": "home", "file": "images/home.jpg", "label": "Дом" },
+    { "id": "02", "slot": "lock", "file": "images/lock.jpg", "label": "Лок" }
+  ]
+}
