@@ -1,0 +1,45 @@
+name: PocketPoster
+options:
+  bundleIdPrefix: com.pocketposter
+  deploymentTarget:
+    iOS: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+    ENABLE_BITCODE: "NO"
+
+targets:
+  PocketPoster:
+    type: application
+    platform: iOS
+    sources:
+      - path: PocketPoster
+      - path: Vendor
+    settings:
+      base:
+        PRODUCT_NAME: PocketPoster
+        PRODUCT_BUNDLE_IDENTIFIER: com.pocketposter.plus
+        INFOPLIST_FILE: PocketPoster/Resources/Info.plist
+        SWIFT_OBJC_BRIDGING_HEADER: PocketPoster/Core/PocketPoster-Bridging-Header.h
+        HEADER_SEARCH_PATHS:
+          - "$(SRCROOT)/Vendor"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_IDENTITY: ""
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGNING_ALLOWED: "NO"
+        OTHER_LDFLAGS:
+          - "-framework"
+          - "FileProvider"
+
+schemes:
+  PocketPoster:
+    build:
+      targets:
+        PocketPoster: all
+    run:
+      config: Debug
+    archive:
+      config: Release
